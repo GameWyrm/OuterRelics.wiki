@@ -1,4 +1,4 @@
-# Addon Guide
+# Getting Started
 
 So, you want to create addons for Outer Relics? Don't worry, it's pretty simple!
 
@@ -12,4 +12,4 @@ Here is the general process for creating addons:
 5. After each spawn, go into VSCode and name the spawn
 6. Register your spawn files in your mod
 
-We'll break this up into multiple pages. Up first, Getting Started.
+We'll break this up into multiple pages. Up first, you need to [create some spawnpoints](https://github.com/GameWyrm/OuterRelics/wiki/Creating-Spawn-Points).
