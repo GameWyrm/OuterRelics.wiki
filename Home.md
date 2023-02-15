@@ -1,1 +1,1 @@
-Welcome to the OuterRelics wiki!
+Welcome to the OuterRelics wiki! If you're looking to make addons for Outer Relics, check the [Addon Guide](https://github.com/GameWyrm/OuterRelics/wiki/Addon-Guide).
