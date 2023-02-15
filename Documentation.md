@@ -191,3 +191,46 @@ private void MyOtherCoolCallback()
   // Do something
 }
 ```
+
+# Placement File Format
+
+The placement files (used for both item and hint placements) have no schema, so if you want to understand what each entry does, check it out here.
+
+## modName
+The unique name of the mod that this file is for.
+
+## orVersion
+The version of Outer Relics that the file was created in.
+
+## modVersion
+The version of the mod that this file is for.
+
+## spawnLocations
+A list of areas that spawn points can appear in
+
+### system
+The name of the system that this location is in. This is used for New Horizons to spawn items in custom systems.
+
+### body
+The internal name of the planet or celestial object that this location is on. Should be in the format of "MyPlanet_Body".
+
+### LocationName
+The name of the location. You need to type this in exactly when adding more spawn points to the location. Appears in hints.
+
+### spawnPoints
+A list of specific spawn points that items or hints can appear.
+
+#### spawnPointName
+The name of the spawn point. Appears in hints.
+
+#### parent
+The path from the body to the specific GameObject the item is connected to.
+
+#### position
+A simplified Vector3 struct, containing x, y, and z vectors. This is the local position of the item when it spawns, relative to its parent.
+
+#### rotation
+A simplified Vector3 struct, containing x, y, and z vectors. This is the local Euler angles of the item when it spawns, relative to its parent.
+
+#### Logic
+All of the conditions within the Logic must be true for an item to spawn in this location. At the moment, logic is only used to determine which planets an item can spawn based on the user's config. However, in the future more useful options will be added. Unless your addon is for vanilla planets, you should leave the logic blank.
