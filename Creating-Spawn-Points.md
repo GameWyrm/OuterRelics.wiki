@@ -56,8 +56,8 @@ If you did everything correctly, then there should be a Hints folder and Placeme
 }
 ```
 
-There's a lot of info here, and if you want to learn more, check the Documentation page. For now, all you need to be concerned with is the `spawnPointName` field. Put in the name of the spawn point, which should be something unique within the location and the user will be able to recognize (for example, "By the Window"). Once you've put in the name, save the file. You can then repeat this process, placing more spawn points to fill out the location. When you're done with one location, you can move to another location and change the active location from the pause menu.
+There's a lot of info here, and if you want to learn more, check the [Documentation page](https://github.com/GameWyrm/OuterRelics/wiki/Documentation#placement-file-format). For now, all you need to be concerned with is the `spawnPointName` field. Put in the name of the spawn point, which should be something unique within the location and the user will be able to recognize (for example, "By the Window"). Once you've put in the name, save the file. You can then repeat this process, placing more spawn points to fill out the location. When you're done with one location, you can move to another location and change the active location from the pause menu.
 
 If you want to place hints, select "Change Placement Mode" from the pause menu. You do not need to set locations for hints or name them (though you can edit the spawnPointNames for personal organization if you wish. Do not edit the locationNames unless you know what you are doing). The process is otherwise the same. Hints are saved in Hints\HintPlacements.json in your mod folder.
 
-Once you've created some or all the spawn points you want, you'll need to register your mod.
+Once you've created some or all the spawn points you want, you'll need to [register your mod](https://github.com/GameWyrm/OuterRelics/wiki/Registering-Your-Mod).
