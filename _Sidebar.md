@@ -8,4 +8,4 @@ If you want to look at documentation, check out
 
 [the API documentation](https://github.com/GameWyrm/OuterRelics/wiki/Documentation#outer-relics-api-documentation)
 
-or [the Placement File documentation](https://github.com/GameWyrm/OuterRelics/wiki/Documentation#outer-relics-api-documentation).
+or [the Placement File documentation](https://github.com/GameWyrm/OuterRelics/wiki/Documentation#placement-file-format).
